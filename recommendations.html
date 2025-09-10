@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JobMatch — Recommendations</title>
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- React CDN -->
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  <script crossorigin src="https://unpkg.com/babel-standalone@6/babel.min.js"></script>
+</head>
+<body class="page-recommend">
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logoMark">JM</div>
+        <div class="brand-text"><strong>JobMatch</strong>
+          <div class="muted small">Online Job Recommendation System</div>
+        </div>
+      </div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="jobseekers.html">Job Seekers</a>
+        <a href="employers.html">Employers</a>
+        <a href="recommendations.html" class="active">Recommendations</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+     <div class="nav-cta">
+        <button class="ghost"><a href="sign-in.html">Sign in</a></button>
+        <button class="btn"><a href="get-started.html">Get Started</a></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="content-block">
+      <div id="root"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>©2025 JobMatch</div>
+      
+    </div>
+  </footer>
+
+  <!-- React App -->
+  <script type="text/babel" src="recommendations.js"></script>
+</body>
+</html>
